@@ -3,8 +3,9 @@ import { join } from "node:path";
 
 const MAX_CODEPOINTS = 240;
 
+// A fixed string: every run writes the same bytes to entry.txt (no clock, no randomness, no network).
 const ENTRY_LINE =
-  "My robot mower and my neighbor's straightened our property line overnight for a cleaner pass; the edge is so crisp I quietly ceded my hammock.";
+  "My robot vacuum's app labeled the living room map: sofa, lamp, 'human (stationary, since March)'.";
 
 function verifyEntryLine(line: string): string {
   const codepoints = [...line];
